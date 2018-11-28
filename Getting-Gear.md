@@ -42,6 +42,7 @@ I don't know much about compounds, but I can give you a checklist:
     1. stabilizer (optional at first)
     1. sight
 1. release (mechanical release aid)
+1. arm guard
 1. arrows
 1. quiver
 1. case
