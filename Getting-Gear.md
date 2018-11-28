@@ -6,7 +6,7 @@
     - archerytalk forums
     - facebook groups
 
-You may not know what gear to get until after you've viewed the page on [[Divisions]] and actually shot both a recurve and compound. After you've narrowed down your choice, you may have a lot of questions. Feel free to ask.
+You may not know what gear to get until after you've viewed the page on [[Disciplines]] and actually shot both a recurve and compound. After you've narrowed down your choice, you may have a lot of questions. Feel free to ask.
 
 # What to buy for your first recurve
 
@@ -29,3 +29,19 @@ Here's the gear you'll want to have. I think every item here is addressed in Equ
 1. archery backpack
 1. sight (Olympic recurve)
 1. stabilizer(s) (Olympic recurve)
+
+# What to buy for your first compound
+
+I don't know much about compounds, but I can give you a checklist:
+
+1. bow - the parts typically come together for starter bows, but ensure you have the following:
+    1. riser
+    1. limbs
+    1. string
+    1. arrow rest
+    1. stabilizer (optional at first)
+    1. sight
+1. release (mechanical release aid)
+1. arrows
+1. quiver
+1. case
