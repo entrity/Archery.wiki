@@ -6,6 +6,8 @@
     - archerytalk forums
     - facebook groups
 
+You may not know what gear to get until after you've viewed the page on [[Divisions]] and actually shot both a recurve and compound. After you've narrowed down your choice, you may have a lot of questions. Feel free to ask.
+
 # What to buy for your first recurve
 
 Almost everyone with whom I shoot shoots intermediate-level gear. For gear that only a pro is likely to ever outgrow, you can the following for $400-$600.
