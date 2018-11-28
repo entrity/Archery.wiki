@@ -5,6 +5,7 @@ Please read the following to decide how best to proceed for your needs.
 - [[Disciplines]] Recurve, compound, etc.
 - [[Getting Gear]]
 - [[Clubs, Events]]
+- [[What gear do I have?]]
 
 ## Where can I shoot?
 
