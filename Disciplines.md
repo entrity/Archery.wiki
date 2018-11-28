@@ -1,6 +1,6 @@
 ## Who defines the divisions?
 
-The primary divisions are (1) **recurve** and (2) **compound**. Do whatever is most fun. Be aware that I will not dwell on the fine points of the subdivisions of these two, but I can answer questions if you have them. As for divisions that are more specific than just 'recurve' and 'compound', different organizations have different rules for what accessories and techniques a given division includes. Two of the organizations whose definitions you may encounter are USA Archery and FITA. That's all I'll say about that.
+The primary divisions are (1) **recurve** and (2) **compound**. Do whatever is most fun. Be aware that I will not dwell on the fine points of the subdivisions of these two, but I can answer questions if you have them. As for divisions that are more specific than just 'recurve' and 'compound', different organizations have different rules for what accessories and techniques a given division includes. Organizations whose definitions you may encounter include USA Archery, FITA, FAA. That's all I'll say about that.
 
 Besides recurve and compound, you may encounter **longbow** or **traditional**. There's not too much to say on that last one, so let's address it now:
 
