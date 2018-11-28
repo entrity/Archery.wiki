@@ -25,3 +25,5 @@ The primary difference between a compound and recurve bow is that the compound b
 Compounds (typically) make use of a sight and stabilizer. The sight can have a magnifying lens. Compounds typically make use of a mechanical release aid (imagine a set of brass knuckles which you manipulate to shoot the bow).
 
 Shooting a compound feels great, and I encourage you to try one at the archery shop before deciding which kind of bow to buy.
+
+Compound is a popular division and is favoured by hunters. If you're shopping for used gear, most of the items I've seen listed are compound.
