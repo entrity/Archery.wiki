@@ -29,20 +29,20 @@ Here's the gear you'll want to have. I think every item here is addressed in Equ
 1. archery backpack
 1. sight (Olympic recurve)
 1. stabilizer(s) (Olympic recurve)
+1. chest guard (optional. depends on your body type and bow)
 
 # What to buy for your first compound
 
-I don't know much about compounds, but I can give you a checklist:
+The best advice I have to offer is on the [Compound Equipment page](https://github.com/entrity/Archery/blob/master/notes/Compound.md#beginners) (particularly under the "Beginners" header), but I can give you a checklist below:
 
 1. bow - the parts typically come together for starter bows, but ensure you have the following:
     1. riser
     1. limbs
     1. string
     1. arrow rest
-    1. stabilizer (optional at first)
+    1. stabilizer
     1. sight
 1. release (mechanical release aid)
-1. arm guard
 1. arrows
 1. quiver
 1. case
