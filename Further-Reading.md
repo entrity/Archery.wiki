@@ -5,3 +5,5 @@
     - [Tuning Your Recurve Bow – Part #2](http://www.bestrecurvebowguide.com/tuning-your-recurve-bow-part-2/): center shot
     - [Tuning Your Recurve Bow – Part #3](http://www.bestrecurvebowguide.com/tuning-your-recurve-bow-part-3/): bare shaft
     - [Tuning Your Recurve Bow – Part #4](http://www.bestrecurvebowguide.com/tuning-your-recurve-bow-part-4/): clearance
+- [
+WHAT ARCHERS NEED TO KNOW ABOUT CAM TIMING](http://www.lancasterarchery.com/blog/what-archers-need-to-know-about-cam-timing/)
