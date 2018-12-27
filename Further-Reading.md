@@ -7,3 +7,6 @@
     - [Tuning Your Recurve Bow – Part #4](http://www.bestrecurvebowguide.com/tuning-your-recurve-bow-part-4/): clearance
 - [
 WHAT ARCHERS NEED TO KNOW ABOUT CAM TIMING](http://www.lancasterarchery.com/blog/what-archers-need-to-know-about-cam-timing/)
+- Target Panic
+    - [USING RELEASE AIDS TO CURE TARGET PANIC](http://www.lancasterarchery.com/blog/using-release-aids-to-cure-target-panic/)
+    - [PODCAST: JOEL TURNER & TOM CLUM SR., TRADITIONAL ARCHERY COACHING AND CURING TARGET PANIC](http://www.lancasterarchery.com/blog/podcast-joel-turner-tom-clum-sr-traditional-archery-coaching-and-curing-target-panic/)
