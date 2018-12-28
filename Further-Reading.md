@@ -10,3 +10,4 @@ WHAT ARCHERS NEED TO KNOW ABOUT CAM TIMING](http://www.lancasterarchery.com/blog
 - Target Panic
     - [USING RELEASE AIDS TO CURE TARGET PANIC](http://www.lancasterarchery.com/blog/using-release-aids-to-cure-target-panic/)
     - [PODCAST: JOEL TURNER & TOM CLUM SR., TRADITIONAL ARCHERY COACHING AND CURING TARGET PANIC](http://www.lancasterarchery.com/blog/podcast-joel-turner-tom-clum-sr-traditional-archery-coaching-and-curing-target-panic/)
+- [Traditional Archery Bows Explained](https://www.youtube.com/embed/fb663d-R5K4?controls=2&rel=0&autoplay=1)
