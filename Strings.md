@@ -10,7 +10,7 @@ Normal 25” riser with medium limbs is a 68” bow, so it would need a 65” st
 Normal 25” riser with long limbs is a 70” bow, so it would need a 67” string.
 
 To order, use this form for an 8125G string:
-https://www.60xcustomstrings.com/60x-8125g-custom-longbow-…/
+[https://www.60xcustomstrings.com/60x-8125g-custom-longbow-…/](https://www.60xcustomstrings.com/60x-8125g-custom-longbow-recurve-bow-string/?fbclid=IwAR0CgSchQf0e4x1tWO_nKic3Vdff38WlkdU_dwsoY-9A1qJodIV4ruMruac)
 
 Select “Recurve” bow type, select any two string colors and any end serving color (center serving will be black). Input the correct string length for your bow length.
 
