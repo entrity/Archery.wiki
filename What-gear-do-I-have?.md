@@ -3,7 +3,7 @@
 - finger tab - Spigarelli Amico
 - arrow rest - Spigarelli ZT
 - grip - Jager CMS with palm pad
-- string - [60x strings](https://www.60xcustomstrings.com/60x-8125-custom-longbow-recurve-bow-string/?fbclid=IwAR1yx50sVTSn_HRMTV3gpiYrNdrJ8x9K7y-cCaDwXHx0LEcJD6TS63GsegA)
+- string - [60x strings](https://www.60xcustomstrings.com/60x-8125-custom-longbow-recurve-bow-string/?fbclid=IwAR1yx50sVTSn_HRMTV3gpiYrNdrJ8x9K7y-cCaDwXHx0LEcJD6TS63GsegA). 67 inches. 8125G.
 - plunger - Shibuya DX
 - arm guard - Beiter soft
 
