@@ -2,11 +2,17 @@
 - limbs - SF Axiom
 - finger tab - Spigarelli Amico
 - arrow rest - Spigarelli ZT
-- grip - Jager 2 with palm pad
-- string - 60x strings
-- arrows - VAP V6
+- grip - Jager CMS with palm pad
+- string - [60x strings](https://www.60xcustomstrings.com/60x-8125-custom-longbow-recurve-bow-string/?fbclid=IwAR1yx50sVTSn_HRMTV3gpiYrNdrJ8x9K7y-cCaDwXHx0LEcJD6TS63GsegA)
 - plunger - Shibuya DX
 - arm guard - Beiter soft
+
+## Arrows
+
+- shafts - VAP V6
+- nocks - 
+- pin bushings - [TopHat Precision Pin Bushings](http://www.lancasterarchery.com/tophat-precision-pin-bushings.html)
+- points 
 
 ## Have also used...
 
