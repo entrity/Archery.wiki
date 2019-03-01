@@ -11,7 +11,7 @@
 
 - shafts - VAP V6
 - nocks - 
-- pin bushings - [TopHat Precision Pin Bushings](http://www.lancasterarchery.com/tophat-precision-pin-bushings.html)
+- pin bushings - [TopHat Precision Pin Bushings](http://www.lancasterarchery.com/tophat-precision-pin-bushings.html) .166" ID
 - points 
 
 ## Have also used...
