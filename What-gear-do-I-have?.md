@@ -12,7 +12,7 @@
 - shafts - VAP V6
 - nocks - 
 - pin bushings - [TopHat Precision Pin Bushings](http://www.lancasterarchery.com/tophat-precision-pin-bushings.html) .166" ID
-- points 
+- points - [Victory VAP Stainless Steel Target Point (Small)](http://www.lancasterarchery.com/victory-vap-stainless-steel-target-point-small.html) 90-100-110 grain
 
 ## Have also used...
 
